@@ -131,4 +131,22 @@ describe("coding-plans build and ESM exports", () => {
     assert.ok(pkg.byVendor("Anthropic").length >= 3);
     assert.ok(pkg.byTool("codex").length >= 5);
   });
+
+  it("runs the CLI list helper with --vendor and --json", async () => {
+    const { execFileSync } = await import("node:child_process");
+    const binPath = join(rootDir, "bin", "coding-plans.mjs");
+
+    const jsonOut = execFileSync(process.execPath, [binPath, "list", "--vendor", "Anthropic", "--json"], {
+      encoding: "utf8",
+    });
+    const parsed = JSON.parse(jsonOut);
+    assert.ok(Array.isArray(parsed) && parsed.length >= 1);
+    assert.ok(parsed.every((t: { vendor: string }) => t.vendor.toLowerCase().includes("anthropic")));
+
+    const tableOut = execFileSync(process.execPath, [binPath, "list", "--vendor", "Anthropic"], {
+      encoding: "utf8",
+    });
+    assert.ok(tableOut.includes("Claude Code"));
+    assert.ok(tableOut.includes("Vendor"));
+  });
 });

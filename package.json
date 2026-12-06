@@ -30,6 +30,9 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "bin": {
+    "coding-plans": "./bin/coding-plans.mjs"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -39,6 +42,7 @@
     "./schema.json": "./dist/schema.json"
   },
   "files": [
+    "bin",
     "dist",
     "data",
     "README.md",
