@@ -31,7 +31,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "coding-plans": "./bin/coding-plans.mjs"
+    "coding-plans": "bin/coding-plans.mjs"
   },
   "exports": {
     ".": {

@@ -3,6 +3,11 @@
 All notable changes to this dataset and package will be documented in this file.
 Versions use calendar versioning (`YYYY.M.D`).
 
+## [Unreleased]
+
+### Added
+- `coding-plans list [--vendor <name>] [--json]` command, by @s1reyash (#7).
+
 ## [2026.12.6] - 2026-12-06
 
 ### Added
