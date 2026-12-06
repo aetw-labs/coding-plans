@@ -1,0 +1,62 @@
+{
+  "toolId": "claude-code",
+  "name": "Claude Code",
+  "vendor": "Anthropic",
+  "sourceUrl": "https://claude.com/pricing",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "claude-code-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": 17,
+      "includedModels": ["claude"],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "Five-hour session limit plus a weekly cap, shared with Claude chat",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://claude.com/pricing"]
+    },
+    {
+      "id": "claude-code-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["claude"],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "5x Pro usage every 5 hours and every week",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://claude.com/pricing"]
+    },
+    {
+      "id": "claude-code-ultra",
+      "plan": "Ultra",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["claude"],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "10x Pro usage every week, no 5-hour limit for verified accounts",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://claude.com/pricing"]
+    }
+  ]
+}

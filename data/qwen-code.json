@@ -1,0 +1,85 @@
+{
+  "toolId": "qwen-code",
+  "name": "Qwen Code (Alibaba Cloud Token Plan)",
+  "vendor": "Alibaba Cloud",
+  "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "qwen-code-lite",
+      "plan": "Token Plan Lite",
+      "priceMonthlyUSD": 6,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["qwen", "deepseek", "glm", "kimi"],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "20,000 credits per month with rolling 5-hour and weekly rate windows (1-2 concurrent agents)",
+        "windows": [
+          { "kind": "monthly", "unit": "credits", "amount": 20000 },
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "weekly", "unit": "credits", "amount": null }
+        ],
+        "published": true
+      },
+      "sources": ["https://www.alibabacloud.com/help/en/model-studio/"]
+    },
+    {
+      "id": "qwen-code-essential",
+      "plan": "Token Plan Essential",
+      "priceMonthlyUSD": 10,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["qwen", "deepseek", "glm", "kimi"],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "45,000 credits per month with rolling 5-hour and weekly rate windows (2-3 concurrent agents)",
+        "windows": [
+          { "kind": "monthly", "unit": "credits", "amount": 45000 },
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "weekly", "unit": "credits", "amount": null }
+        ],
+        "published": true
+      },
+      "sources": ["https://www.alibabacloud.com/help/en/model-studio/"]
+    },
+    {
+      "id": "qwen-code-standard",
+      "plan": "Token Plan Standard",
+      "priceMonthlyUSD": 18,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["qwen", "deepseek", "glm", "kimi"],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "80,000 credits per month with rolling 5-hour and weekly rate windows (3-4 concurrent agents)",
+        "windows": [
+          { "kind": "monthly", "unit": "credits", "amount": 80000 },
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "weekly", "unit": "credits", "amount": null }
+        ],
+        "published": true
+      },
+      "sources": ["https://www.alibabacloud.com/help/en/model-studio/"]
+    },
+    {
+      "id": "qwen-code-pro",
+      "plan": "Token Plan Pro",
+      "priceMonthlyUSD": 43,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["qwen", "deepseek", "glm", "kimi"],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "200,000 credits per month with rolling 5-hour and weekly rate windows (6-8 concurrent agents)",
+        "windows": [
+          { "kind": "monthly", "unit": "credits", "amount": 200000 },
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "weekly", "unit": "credits", "amount": null }
+        ],
+        "published": true
+      },
+      "sources": ["https://www.alibabacloud.com/help/en/model-studio/"]
+    }
+  ]
+}

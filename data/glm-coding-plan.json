@@ -1,0 +1,63 @@
+{
+  "toolId": "glm-coding-plan",
+  "name": "GLM Coding Plan",
+  "vendor": "Z.ai",
+  "sourceUrl": "https://z.ai/subscribe",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "glm-coding-plan-lite",
+      "plan": "Lite",
+      "priceMonthlyUSD": 18,
+      "priceMonthlyAnnualUSD": 12.6,
+      "includedModels": ["glm"],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "2,000 credits per 5 hours, 10,000 per week",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": 2000 },
+          { "kind": "weekly", "unit": "credits", "amount": 10000 }
+        ],
+        "published": true
+      },
+      "sources": ["https://z.ai/subscribe"]
+    },
+    {
+      "id": "glm-coding-plan-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 80,
+      "priceMonthlyAnnualUSD": 56,
+      "includedModels": ["glm"],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "12,000 credits per 5 hours, 60,000 per week",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": 12000 },
+          { "kind": "weekly", "unit": "credits", "amount": 60000 }
+        ],
+        "published": true
+      },
+      "sources": ["https://z.ai/subscribe"]
+    },
+    {
+      "id": "glm-coding-plan-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 168,
+      "priceMonthlyAnnualUSD": 117.6,
+      "includedModels": ["glm"],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "28,000 credits per 5 hours, 140,000 per week",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": 28000 },
+          { "kind": "weekly", "unit": "credits", "amount": 140000 }
+        ],
+        "published": true
+      },
+      "sources": ["https://z.ai/subscribe"]
+    }
+  ]
+}

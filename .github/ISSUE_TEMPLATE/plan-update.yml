@@ -1,0 +1,25 @@
+name: Add or update a coding plan
+description: Report a price/limit change or propose a new AI coding subscription vendor
+labels: ["data"]
+body:
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor / Tool Name
+      placeholder: e.g. Augment Code, JetBrains AI, Sourcegraph Amp
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Pricing / Limits URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Prices & Stated Limits (USD)
+      description: Paste the US list prices and exact limit wording shown on the vendor's page.
+    validations:
+      required: true

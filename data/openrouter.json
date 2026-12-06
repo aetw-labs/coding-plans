@@ -1,0 +1,26 @@
+{
+  "toolId": "openrouter",
+  "name": "OpenRouter",
+  "vendor": "OpenRouter",
+  "sourceUrl": "https://openrouter.ai/pricing",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "openrouter-payg",
+      "plan": "Pay-as-you-go",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["multi", "claude", "gpt", "gemini", "deepseek", "qwen", "glm", "kimi", "grok"],
+      "extraCostModels": ["multi", "claude", "gpt", "gemini", "deepseek", "qwen", "glm", "kimi", "grok"],
+      "access": "Claude Code, Codex, Cline, Roo Code and any OpenAI/Anthropic-compatible agent via API key",
+      "limits": {
+        "text": "Pay-as-you-go per token with 0% inference markup over provider list rates plus ~5.5% fiat (~5.0% crypto) credit purchase fee",
+        "windows": [
+          { "kind": "pay-as-you-go", "unit": "usd", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://openrouter.ai/pricing", "https://openrouter.ai/models"]
+    }
+  ]
+}

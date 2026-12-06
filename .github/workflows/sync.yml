@@ -1,0 +1,48 @@
+name: Daily Sanity Sync
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run sync
+      - name: Check for data changes
+        id: diff
+        run: |
+          if git diff --quiet data/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Bump calendar version and rebuild dist
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          CALVER=$(date -u +"%Y.%-m.%-d")
+          npm version "$CALVER" --no-git-tag-version --allow-same-version
+          npm run build
+          npm test
+      - name: Create Pull Request
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(data): sync codingTool changes from Sanity"
+          branch: chore/sanity-sync
+          delete-branch: true
+          title: "chore(data): sync latest coding plan changes"
+          body: |
+            Automated daily sync from the public AETW Sanity `codingTool` dataset.
+            Please review the changed `data/*.json` entries and merge if accurate.

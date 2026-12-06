@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to this dataset and package will be documented in this file.
+Versions use calendar versioning (`YYYY.M.D`).
+
+## [2026.12.6] - 2026-12-06
+
+### Added
+- Initial public release covering 11 AI coding tools and API baselines (`claude-code`, `codex`, `cursor`, `glm-coding-plan`, `github-copilot`, `google-antigravity`, `windsurf`, `openrouter`, `kimi-code`, `qwen-code`, `deepseek`).
+- Typed ESM package exports (`plans`, `tools`, `dataset`, `getPlan`, `byTool`, `byVendor`, `DATA_VERSION`, `VERIFIED_ON`).
+- JSON Schema (`dist/schema.json`), 45-day/90-day freshness validation (`scripts/validate.ts`), and daily Sanity sync script (`scripts/sync-from-aetw.ts`).

@@ -1,0 +1,113 @@
+{
+  "toolId": "codex",
+  "name": "Codex",
+  "vendor": "OpenAI",
+  "sourceUrl": "https://learn.chatgpt.com/docs/pricing",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "codex-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "ChatGPT desktop app only (rolling out)",
+      "limits": {
+        "text": "GPT-6 Luna only",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    },
+    {
+      "id": "codex-go",
+      "plan": "Go",
+      "priceMonthlyUSD": 8,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "ChatGPT desktop app only (rolling out)",
+      "limits": {
+        "text": "GPT-6 Luna only",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    },
+    {
+      "id": "codex-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "Per 5 hours: 6-50 messages on GPT-6.2 Astra, 17-180 on GPT-6.2 Sol, 350-3,000 on GPT-6 Luna",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "messages",
+            "amount": 17,
+            "minAmount": 17,
+            "maxAmount": 180,
+            "notes": "GPT-6.2 Sol range (17-180 messages per 5h); GPT-6.2 Astra is 6-50, GPT-6 Luna is 350-3,000"
+          }
+        ],
+        "published": true
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    },
+    {
+      "id": "codex-pro-100",
+      "plan": "Pro $100",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently",
+        "windows": [],
+        "published": false
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    },
+    {
+      "id": "codex-pro-200",
+      "plan": "Pro $200",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently, plus Ultrafast mode on GPT-6.2 Sol",
+        "windows": [],
+        "published": false
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    },
+    {
+      "id": "codex-pro-500",
+      "plan": "Pro $500",
+      "priceMonthlyUSD": 500,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gpt"],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently, plus Ultrafast mode",
+        "windows": [],
+        "published": false
+      },
+      "sources": ["https://learn.chatgpt.com/docs/pricing"]
+    }
+  ]
+}

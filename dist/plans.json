@@ -1,0 +1,2528 @@
+{
+  "version": "2026.12.6",
+  "verifiedOn": "2026-12-06",
+  "tools": [
+    {
+      "toolId": "claude-code",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "sourceUrl": "https://claude.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "claude-code-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 20,
+          "priceMonthlyAnnualUSD": 17,
+          "includedModels": [
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Terminal, VS Code, JetBrains, desktop, web",
+          "limits": {
+            "text": "Five-hour session limit plus a weekly cap, shared with Claude chat",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://claude.com/pricing"
+          ]
+        },
+        {
+          "id": "claude-code-max",
+          "plan": "Max",
+          "priceMonthlyUSD": 100,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Terminal, VS Code, JetBrains, desktop, web",
+          "limits": {
+            "text": "5x Pro usage every 5 hours and every week",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://claude.com/pricing"
+          ]
+        },
+        {
+          "id": "claude-code-ultra",
+          "plan": "Ultra",
+          "priceMonthlyUSD": 200,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Terminal, VS Code, JetBrains, desktop, web",
+          "limits": {
+            "text": "10x Pro usage every week, no 5-hour limit for verified accounts",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://claude.com/pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "codex",
+      "name": "Codex",
+      "vendor": "OpenAI",
+      "sourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "codex-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "ChatGPT desktop app only (rolling out)",
+          "limits": {
+            "text": "GPT-6 Luna only",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        },
+        {
+          "id": "codex-go",
+          "plan": "Go",
+          "priceMonthlyUSD": 8,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "ChatGPT desktop app only (rolling out)",
+          "limits": {
+            "text": "GPT-6 Luna only",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        },
+        {
+          "id": "codex-plus",
+          "plan": "Plus",
+          "priceMonthlyUSD": 20,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "CLI, IDE, web, iOS",
+          "limits": {
+            "text": "Per 5 hours: 6-50 messages on GPT-6.2 Astra, 17-180 on GPT-6.2 Sol, 350-3,000 on GPT-6 Luna",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "messages",
+                "amount": 17,
+                "minAmount": 17,
+                "maxAmount": 180,
+                "notes": "GPT-6.2 Sol range (17-180 messages per 5h); GPT-6.2 Astra is 6-50, GPT-6 Luna is 350-3,000"
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        },
+        {
+          "id": "codex-pro-100",
+          "plan": "Pro $100",
+          "priceMonthlyUSD": 100,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "CLI, IDE, web, iOS",
+          "limits": {
+            "text": "No five-hour limit currently",
+            "windows": [],
+            "published": false
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        },
+        {
+          "id": "codex-pro-200",
+          "plan": "Pro $200",
+          "priceMonthlyUSD": 200,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "CLI, IDE, web, iOS",
+          "limits": {
+            "text": "No five-hour limit currently, plus Ultrafast mode on GPT-6.2 Sol",
+            "windows": [],
+            "published": false
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        },
+        {
+          "id": "codex-pro-500",
+          "plan": "Pro $500",
+          "priceMonthlyUSD": 500,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gpt"
+          ],
+          "extraCostModels": [],
+          "access": "CLI, IDE, web, iOS",
+          "limits": {
+            "text": "No five-hour limit currently, plus Ultrafast mode",
+            "windows": [],
+            "published": false
+          },
+          "sources": [
+            "https://learn.chatgpt.com/docs/pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "cursor",
+      "name": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "sourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "cursor-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "grok"
+          ],
+          "extraCostModels": [],
+          "access": "Cursor editor",
+          "limits": {
+            "text": "Limited agent and chat requests",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "requests",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://cursor.com/pricing"
+          ]
+        },
+        {
+          "id": "cursor-plus",
+          "plan": "Plus",
+          "priceMonthlyUSD": 8,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "grok"
+          ],
+          "extraCostModels": [],
+          "access": "Cursor editor",
+          "limits": {
+            "text": "Shared weekly usage pool, Grok models only",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://cursor.com/pricing"
+          ]
+        },
+        {
+          "id": "cursor-premium",
+          "plan": "Premium",
+          "priceMonthlyUSD": 30,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "grok"
+          ],
+          "extraCostModels": [
+            "claude",
+            "gpt"
+          ],
+          "access": "Cursor editor, cloud agents",
+          "limits": {
+            "text": "4x Plus usage, refreshed weekly",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://cursor.com/pricing"
+          ]
+        },
+        {
+          "id": "cursor-super",
+          "plan": "Super",
+          "priceMonthlyUSD": 100,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "grok"
+          ],
+          "extraCostModels": [
+            "claude",
+            "gpt"
+          ],
+          "access": "Cursor editor, cloud agents",
+          "limits": {
+            "text": "15x Plus usage, refreshed weekly",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://cursor.com/pricing"
+          ]
+        },
+        {
+          "id": "cursor-ultra",
+          "plan": "Ultra",
+          "priceMonthlyUSD": 200,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "grok"
+          ],
+          "extraCostModels": [
+            "claude",
+            "gpt"
+          ],
+          "access": "Cursor editor, cloud agents",
+          "limits": {
+            "text": "50x Plus usage, refreshed weekly",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://cursor.com/pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "deepseek",
+      "name": "DeepSeek API",
+      "vendor": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "deepseek-payg",
+          "plan": "Pay-as-you-go API",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "deepseek"
+          ],
+          "extraCostModels": [
+            "deepseek"
+          ],
+          "access": "Claude Code (via /anthropic endpoint), Codex, Cline and OpenAI-compatible agents via API key",
+          "limits": {
+            "text": "Pay-as-you-go per token ($0.30/$1.20 per 1M peak on deepseek-flash, $1.32/$3.96 peak on deepseek-v4-pro; 50% off during off-peak UTC hours and lower cache-hit rates)",
+            "windows": [
+              {
+                "kind": "pay-as-you-go",
+                "unit": "usd",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://api-docs.deepseek.com/quick_start/pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "github-copilot",
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "github-copilot-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "extraCostModels": [],
+          "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+          "limits": {
+            "text": "Up to 2,000 code completions/month and limited monthly AI credit allowance with auto model selection",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://github.com/features/copilot/plans"
+          ]
+        },
+        {
+          "id": "github-copilot-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 10,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "extraCostModels": [],
+          "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+          "limits": {
+            "text": "Unlimited code completions plus 1,500 AI credits/month (1,000 base + 500 flex, worth $15 at $0.01/credit)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 1500,
+                "creditValueUSD": 0.01,
+                "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://github.com/features/copilot/plans"
+          ]
+        },
+        {
+          "id": "github-copilot-pro-plus",
+          "plan": "Pro+",
+          "priceMonthlyUSD": 39,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "extraCostModels": [],
+          "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+          "limits": {
+            "text": "Unlimited code completions plus 7,000 AI credits/month (3,900 base + 3,100 flex, worth $70 at $0.01/credit)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 7000,
+                "creditValueUSD": 0.01,
+                "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://github.com/features/copilot/plans"
+          ]
+        },
+        {
+          "id": "github-copilot-max",
+          "plan": "Max",
+          "priceMonthlyUSD": 100,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "extraCostModels": [],
+          "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+          "limits": {
+            "text": "Unlimited code completions plus 20,000 AI credits/month (10,000 base + 10,000 flex, worth $200 at $0.01/credit)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 20000,
+                "creditValueUSD": 0.01,
+                "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://github.com/features/copilot/plans"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "glm-coding-plan",
+      "name": "GLM Coding Plan",
+      "vendor": "Z.ai",
+      "sourceUrl": "https://z.ai/subscribe",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "glm-coding-plan-lite",
+          "plan": "Lite",
+          "priceMonthlyUSD": 18,
+          "priceMonthlyAnnualUSD": 12.6,
+          "includedModels": [
+            "glm"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Cline and other agents via API key",
+          "limits": {
+            "text": "2,000 credits per 5 hours, 10,000 per week",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": 2000
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": 10000
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://z.ai/subscribe"
+          ]
+        },
+        {
+          "id": "glm-coding-plan-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 80,
+          "priceMonthlyAnnualUSD": 56,
+          "includedModels": [
+            "glm"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Cline and other agents via API key",
+          "limits": {
+            "text": "12,000 credits per 5 hours, 60,000 per week",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": 12000
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": 60000
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://z.ai/subscribe"
+          ]
+        },
+        {
+          "id": "glm-coding-plan-max",
+          "plan": "Max",
+          "priceMonthlyUSD": 168,
+          "priceMonthlyAnnualUSD": 117.6,
+          "includedModels": [
+            "glm"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Cline and other agents via API key",
+          "limits": {
+            "text": "28,000 credits per 5 hours, 140,000 per week",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": 28000
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": 140000
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://z.ai/subscribe"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "google-antigravity",
+      "name": "Google Antigravity (Gemini CLI / agy)",
+      "vendor": "Google",
+      "sourceUrl": "https://antigravity.google",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "google-antigravity-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gemini"
+          ],
+          "extraCostModels": [],
+          "access": "Antigravity IDE, agy CLI",
+          "limits": {
+            "text": "Unlimited tab completions plus baseline weekly agent quota on Gemini 4 Hydrogen",
+            "windows": [
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://antigravity.google",
+            "https://one.google.com/about/google-ai-plans/"
+          ]
+        },
+        {
+          "id": "google-antigravity-pro",
+          "plan": "Google AI Pro",
+          "priceMonthlyUSD": 19.99,
+          "priceMonthlyAnnualUSD": 16.67,
+          "includedModels": [
+            "gemini",
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Antigravity IDE, agy CLI",
+          "limits": {
+            "text": "Higher agent quota refreshing every 5 hours up to a weekly cap across Gemini 4 and partner Claude models",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://antigravity.google",
+            "https://one.google.com/about/google-ai-plans/"
+          ]
+        },
+        {
+          "id": "google-antigravity-ultra-5x",
+          "plan": "Google AI Ultra 5x",
+          "priceMonthlyUSD": 99.99,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gemini",
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Antigravity IDE, agy CLI",
+          "limits": {
+            "text": "5x Google AI Pro agent usage with 5-hour quota refreshes and weekly cap",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://antigravity.google",
+            "https://one.google.com/about/google-ai-plans/"
+          ]
+        },
+        {
+          "id": "google-antigravity-ultra-20x",
+          "plan": "Google AI Ultra 20x",
+          "priceMonthlyUSD": 199.99,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "gemini",
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "Antigravity IDE, agy CLI",
+          "limits": {
+            "text": "20x Google AI Pro agent usage with maximum 5-hour and weekly rate limits",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://antigravity.google",
+            "https://one.google.com/about/google-ai-plans/"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "kimi-code",
+      "name": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "sourceUrl": "https://www.kimi.com",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "kimi-code-plus",
+          "plan": "Plus",
+          "priceMonthlyUSD": 19,
+          "priceMonthlyAnnualUSD": 15,
+          "includedModels": [
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Codex, OpenCode and Kimi CLI via Kimi Code Console key",
+          "limits": {
+            "text": "Rolling 5-hour rate window plus monthly shared membership credit pool (1 concurrent agent task)",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://www.kimi.com"
+          ]
+        },
+        {
+          "id": "kimi-code-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 39,
+          "priceMonthlyAnnualUSD": 31,
+          "includedModels": [
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+          "limits": {
+            "text": "Expanded rolling 5-hour rate window and monthly agent credit pool plus Goal Mode",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://www.kimi.com"
+          ]
+        },
+        {
+          "id": "kimi-code-max",
+          "plan": "Max",
+          "priceMonthlyUSD": 99,
+          "priceMonthlyAnnualUSD": 79,
+          "includedModels": [
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+          "limits": {
+            "text": "Higher rolling 5-hour rate window, larger monthly credit pool, higher agent concurrency and 1M context",
+            "windows": [
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://www.kimi.com"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "openrouter",
+      "name": "OpenRouter",
+      "vendor": "OpenRouter",
+      "sourceUrl": "https://openrouter.ai/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "openrouter-payg",
+          "plan": "Pay-as-you-go",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "multi",
+            "claude",
+            "gpt",
+            "gemini",
+            "deepseek",
+            "qwen",
+            "glm",
+            "kimi",
+            "grok"
+          ],
+          "extraCostModels": [
+            "multi",
+            "claude",
+            "gpt",
+            "gemini",
+            "deepseek",
+            "qwen",
+            "glm",
+            "kimi",
+            "grok"
+          ],
+          "access": "Claude Code, Codex, Cline, Roo Code and any OpenAI/Anthropic-compatible agent via API key",
+          "limits": {
+            "text": "Pay-as-you-go per token with 0% inference markup over provider list rates plus ~5.5% fiat (~5.0% crypto) credit purchase fee",
+            "windows": [
+              {
+                "kind": "pay-as-you-go",
+                "unit": "usd",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://openrouter.ai/pricing",
+            "https://openrouter.ai/models"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "qwen-code",
+      "name": "Qwen Code (Alibaba Cloud Token Plan)",
+      "vendor": "Alibaba Cloud",
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "qwen-code-lite",
+          "plan": "Token Plan Lite",
+          "priceMonthlyUSD": 6,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "qwen",
+            "deepseek",
+            "glm",
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+          "limits": {
+            "text": "20,000 credits per month with rolling 5-hour and weekly rate windows (1-2 concurrent agents)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 20000
+              },
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://www.alibabacloud.com/help/en/model-studio/"
+          ]
+        },
+        {
+          "id": "qwen-code-essential",
+          "plan": "Token Plan Essential",
+          "priceMonthlyUSD": 10,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "qwen",
+            "deepseek",
+            "glm",
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+          "limits": {
+            "text": "45,000 credits per month with rolling 5-hour and weekly rate windows (2-3 concurrent agents)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 45000
+              },
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://www.alibabacloud.com/help/en/model-studio/"
+          ]
+        },
+        {
+          "id": "qwen-code-standard",
+          "plan": "Token Plan Standard",
+          "priceMonthlyUSD": 18,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "qwen",
+            "deepseek",
+            "glm",
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+          "limits": {
+            "text": "80,000 credits per month with rolling 5-hour and weekly rate windows (3-4 concurrent agents)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 80000
+              },
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://www.alibabacloud.com/help/en/model-studio/"
+          ]
+        },
+        {
+          "id": "qwen-code-pro",
+          "plan": "Token Plan Pro",
+          "priceMonthlyUSD": 43,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "qwen",
+            "deepseek",
+            "glm",
+            "kimi"
+          ],
+          "extraCostModels": [],
+          "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+          "limits": {
+            "text": "200,000 credits per month with rolling 5-hour and weekly rate windows (6-8 concurrent agents)",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "credits",
+                "amount": 200000
+              },
+              {
+                "kind": "rolling",
+                "hours": 5,
+                "unit": "credits",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "credits",
+                "amount": null
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://www.alibabacloud.com/help/en/model-studio/"
+          ]
+        }
+      ]
+    },
+    {
+      "toolId": "windsurf",
+      "name": "Windsurf",
+      "vendor": "Cognition",
+      "sourceUrl": "https://windsurf.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "plans": [
+        {
+          "id": "windsurf-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "swe"
+          ],
+          "extraCostModels": [],
+          "access": "Windsurf editor, IDE extensions",
+          "limits": {
+            "text": "Unlimited Tab completions and inline edits plus light daily and weekly agent quota",
+            "windows": [
+              {
+                "kind": "daily",
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://windsurf.com/pricing",
+            "https://devin.ai/pricing"
+          ]
+        },
+        {
+          "id": "windsurf-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 20,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini",
+            "swe"
+          ],
+          "extraCostModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "access": "Windsurf editor, IDE extensions",
+          "limits": {
+            "text": "Unlimited Tab completions plus standard daily and weekly Cascade agent quotas; extra usage billed at API token rates",
+            "windows": [
+              {
+                "kind": "daily",
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://windsurf.com/pricing",
+            "https://devin.ai/pricing"
+          ]
+        },
+        {
+          "id": "windsurf-max",
+          "plan": "Max",
+          "priceMonthlyUSD": 200,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude",
+            "gpt",
+            "gemini",
+            "swe"
+          ],
+          "extraCostModels": [
+            "claude",
+            "gpt",
+            "gemini"
+          ],
+          "access": "Windsurf editor, IDE extensions, Devin cloud agents",
+          "limits": {
+            "text": "Expanded daily and weekly agent quotas across frontier models plus Devin cloud features",
+            "windows": [
+              {
+                "kind": "daily",
+                "unit": "unknown",
+                "amount": null
+              },
+              {
+                "kind": "weekly",
+                "unit": "unknown",
+                "amount": null
+              }
+            ],
+            "published": false
+          },
+          "sources": [
+            "https://windsurf.com/pricing",
+            "https://devin.ai/pricing"
+          ]
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "claude-code-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": 17,
+      "includedModels": [
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "Five-hour session limit plus a weekly cap, shared with Claude chat",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://claude.com/pricing"
+      ],
+      "toolId": "claude-code",
+      "toolName": "Claude Code",
+      "vendor": "Anthropic",
+      "toolSourceUrl": "https://claude.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "claude-code-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "5x Pro usage every 5 hours and every week",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://claude.com/pricing"
+      ],
+      "toolId": "claude-code",
+      "toolName": "Claude Code",
+      "vendor": "Anthropic",
+      "toolSourceUrl": "https://claude.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "claude-code-ultra",
+      "plan": "Ultra",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Terminal, VS Code, JetBrains, desktop, web",
+      "limits": {
+        "text": "10x Pro usage every week, no 5-hour limit for verified accounts",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://claude.com/pricing"
+      ],
+      "toolId": "claude-code",
+      "toolName": "Claude Code",
+      "vendor": "Anthropic",
+      "toolSourceUrl": "https://claude.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "ChatGPT desktop app only (rolling out)",
+      "limits": {
+        "text": "GPT-6 Luna only",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-go",
+      "plan": "Go",
+      "priceMonthlyUSD": 8,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "ChatGPT desktop app only (rolling out)",
+      "limits": {
+        "text": "GPT-6 Luna only",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "Per 5 hours: 6-50 messages on GPT-6.2 Astra, 17-180 on GPT-6.2 Sol, 350-3,000 on GPT-6 Luna",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "messages",
+            "amount": 17,
+            "minAmount": 17,
+            "maxAmount": 180,
+            "notes": "GPT-6.2 Sol range (17-180 messages per 5h); GPT-6.2 Astra is 6-50, GPT-6 Luna is 350-3,000"
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-pro-100",
+      "plan": "Pro $100",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently",
+        "windows": [],
+        "published": false
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-pro-200",
+      "plan": "Pro $200",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently, plus Ultrafast mode on GPT-6.2 Sol",
+        "windows": [],
+        "published": false
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "codex-pro-500",
+      "plan": "Pro $500",
+      "priceMonthlyUSD": 500,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gpt"
+      ],
+      "extraCostModels": [],
+      "access": "CLI, IDE, web, iOS",
+      "limits": {
+        "text": "No five-hour limit currently, plus Ultrafast mode",
+        "windows": [],
+        "published": false
+      },
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing"
+      ],
+      "toolId": "codex",
+      "toolName": "Codex",
+      "vendor": "OpenAI",
+      "toolSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cursor-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "grok"
+      ],
+      "extraCostModels": [],
+      "access": "Cursor editor",
+      "limits": {
+        "text": "Limited agent and chat requests",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "requests",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://cursor.com/pricing"
+      ],
+      "toolId": "cursor",
+      "toolName": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "toolSourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cursor-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 8,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "grok"
+      ],
+      "extraCostModels": [],
+      "access": "Cursor editor",
+      "limits": {
+        "text": "Shared weekly usage pool, Grok models only",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://cursor.com/pricing"
+      ],
+      "toolId": "cursor",
+      "toolName": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "toolSourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cursor-premium",
+      "plan": "Premium",
+      "priceMonthlyUSD": 30,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "grok"
+      ],
+      "extraCostModels": [
+        "claude",
+        "gpt"
+      ],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "4x Plus usage, refreshed weekly",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://cursor.com/pricing"
+      ],
+      "toolId": "cursor",
+      "toolName": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "toolSourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cursor-super",
+      "plan": "Super",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "grok"
+      ],
+      "extraCostModels": [
+        "claude",
+        "gpt"
+      ],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "15x Plus usage, refreshed weekly",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://cursor.com/pricing"
+      ],
+      "toolId": "cursor",
+      "toolName": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "toolSourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cursor-ultra",
+      "plan": "Ultra",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "grok"
+      ],
+      "extraCostModels": [
+        "claude",
+        "gpt"
+      ],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "50x Plus usage, refreshed weekly",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://cursor.com/pricing"
+      ],
+      "toolId": "cursor",
+      "toolName": "Cursor",
+      "vendor": "Anysphere (X Subscription)",
+      "toolSourceUrl": "https://cursor.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "deepseek-payg",
+      "plan": "Pay-as-you-go API",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "deepseek"
+      ],
+      "extraCostModels": [
+        "deepseek"
+      ],
+      "access": "Claude Code (via /anthropic endpoint), Codex, Cline and OpenAI-compatible agents via API key",
+      "limits": {
+        "text": "Pay-as-you-go per token ($0.30/$1.20 per 1M peak on deepseek-flash, $1.32/$3.96 peak on deepseek-v4-pro; 50% off during off-peak UTC hours and lower cache-hit rates)",
+        "windows": [
+          {
+            "kind": "pay-as-you-go",
+            "unit": "usd",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://api-docs.deepseek.com/quick_start/pricing"
+      ],
+      "toolId": "deepseek",
+      "toolName": "DeepSeek API",
+      "vendor": "DeepSeek",
+      "toolSourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "github-copilot-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "extraCostModels": [],
+      "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+      "limits": {
+        "text": "Up to 2,000 code completions/month and limited monthly AI credit allowance with auto model selection",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://github.com/features/copilot/plans"
+      ],
+      "toolId": "github-copilot",
+      "toolName": "GitHub Copilot",
+      "vendor": "GitHub",
+      "toolSourceUrl": "https://github.com/features/copilot/plans",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "github-copilot-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 10,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "extraCostModels": [],
+      "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+      "limits": {
+        "text": "Unlimited code completions plus 1,500 AI credits/month (1,000 base + 500 flex, worth $15 at $0.01/credit)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 1500,
+            "creditValueUSD": 0.01,
+            "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://github.com/features/copilot/plans"
+      ],
+      "toolId": "github-copilot",
+      "toolName": "GitHub Copilot",
+      "vendor": "GitHub",
+      "toolSourceUrl": "https://github.com/features/copilot/plans",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "github-copilot-pro-plus",
+      "plan": "Pro+",
+      "priceMonthlyUSD": 39,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "extraCostModels": [],
+      "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+      "limits": {
+        "text": "Unlimited code completions plus 7,000 AI credits/month (3,900 base + 3,100 flex, worth $70 at $0.01/credit)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 7000,
+            "creditValueUSD": 0.01,
+            "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://github.com/features/copilot/plans"
+      ],
+      "toolId": "github-copilot",
+      "toolName": "GitHub Copilot",
+      "vendor": "GitHub",
+      "toolSourceUrl": "https://github.com/features/copilot/plans",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "github-copilot-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "extraCostModels": [],
+      "access": "VS Code, JetBrains, Visual Studio, CLI, github.com",
+      "limits": {
+        "text": "Unlimited code completions plus 20,000 AI credits/month (10,000 base + 10,000 flex, worth $200 at $0.01/credit)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 20000,
+            "creditValueUSD": 0.01,
+            "notes": "1 GitHub AI Credit = $0.01 USD of token usage across chat and agent mode"
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://github.com/features/copilot/plans"
+      ],
+      "toolId": "github-copilot",
+      "toolName": "GitHub Copilot",
+      "vendor": "GitHub",
+      "toolSourceUrl": "https://github.com/features/copilot/plans",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "glm-coding-plan-lite",
+      "plan": "Lite",
+      "priceMonthlyUSD": 18,
+      "priceMonthlyAnnualUSD": 12.6,
+      "includedModels": [
+        "glm"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "2,000 credits per 5 hours, 10,000 per week",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": 2000
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": 10000
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://z.ai/subscribe"
+      ],
+      "toolId": "glm-coding-plan",
+      "toolName": "GLM Coding Plan",
+      "vendor": "Z.ai",
+      "toolSourceUrl": "https://z.ai/subscribe",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "glm-coding-plan-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 80,
+      "priceMonthlyAnnualUSD": 56,
+      "includedModels": [
+        "glm"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "12,000 credits per 5 hours, 60,000 per week",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": 12000
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": 60000
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://z.ai/subscribe"
+      ],
+      "toolId": "glm-coding-plan",
+      "toolName": "GLM Coding Plan",
+      "vendor": "Z.ai",
+      "toolSourceUrl": "https://z.ai/subscribe",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "glm-coding-plan-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 168,
+      "priceMonthlyAnnualUSD": 117.6,
+      "includedModels": [
+        "glm"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Cline and other agents via API key",
+      "limits": {
+        "text": "28,000 credits per 5 hours, 140,000 per week",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": 28000
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": 140000
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://z.ai/subscribe"
+      ],
+      "toolId": "glm-coding-plan",
+      "toolName": "GLM Coding Plan",
+      "vendor": "Z.ai",
+      "toolSourceUrl": "https://z.ai/subscribe",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "google-antigravity-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gemini"
+      ],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "Unlimited tab completions plus baseline weekly agent quota on Gemini 4 Hydrogen",
+        "windows": [
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://antigravity.google",
+        "https://one.google.com/about/google-ai-plans/"
+      ],
+      "toolId": "google-antigravity",
+      "toolName": "Google Antigravity (Gemini CLI / agy)",
+      "vendor": "Google",
+      "toolSourceUrl": "https://antigravity.google",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "google-antigravity-pro",
+      "plan": "Google AI Pro",
+      "priceMonthlyUSD": 19.99,
+      "priceMonthlyAnnualUSD": 16.67,
+      "includedModels": [
+        "gemini",
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "Higher agent quota refreshing every 5 hours up to a weekly cap across Gemini 4 and partner Claude models",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://antigravity.google",
+        "https://one.google.com/about/google-ai-plans/"
+      ],
+      "toolId": "google-antigravity",
+      "toolName": "Google Antigravity (Gemini CLI / agy)",
+      "vendor": "Google",
+      "toolSourceUrl": "https://antigravity.google",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "google-antigravity-ultra-5x",
+      "plan": "Google AI Ultra 5x",
+      "priceMonthlyUSD": 99.99,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gemini",
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "5x Google AI Pro agent usage with 5-hour quota refreshes and weekly cap",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://antigravity.google",
+        "https://one.google.com/about/google-ai-plans/"
+      ],
+      "toolId": "google-antigravity",
+      "toolName": "Google Antigravity (Gemini CLI / agy)",
+      "vendor": "Google",
+      "toolSourceUrl": "https://antigravity.google",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "google-antigravity-ultra-20x",
+      "plan": "Google AI Ultra 20x",
+      "priceMonthlyUSD": 199.99,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "gemini",
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "20x Google AI Pro agent usage with maximum 5-hour and weekly rate limits",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://antigravity.google",
+        "https://one.google.com/about/google-ai-plans/"
+      ],
+      "toolId": "google-antigravity",
+      "toolName": "Google Antigravity (Gemini CLI / agy)",
+      "vendor": "Google",
+      "toolSourceUrl": "https://antigravity.google",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "kimi-code-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 19,
+      "priceMonthlyAnnualUSD": 15,
+      "includedModels": [
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Rolling 5-hour rate window plus monthly shared membership credit pool (1 concurrent agent task)",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://www.kimi.com"
+      ],
+      "toolId": "kimi-code",
+      "toolName": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "toolSourceUrl": "https://www.kimi.com",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "kimi-code-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 39,
+      "priceMonthlyAnnualUSD": 31,
+      "includedModels": [
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Expanded rolling 5-hour rate window and monthly agent credit pool plus Goal Mode",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://www.kimi.com"
+      ],
+      "toolId": "kimi-code",
+      "toolName": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "toolSourceUrl": "https://www.kimi.com",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "kimi-code-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 99,
+      "priceMonthlyAnnualUSD": 79,
+      "includedModels": [
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Higher rolling 5-hour rate window, larger monthly credit pool, higher agent concurrency and 1M context",
+        "windows": [
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://www.kimi.com"
+      ],
+      "toolId": "kimi-code",
+      "toolName": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "toolSourceUrl": "https://www.kimi.com",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "openrouter-payg",
+      "plan": "Pay-as-you-go",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "multi",
+        "claude",
+        "gpt",
+        "gemini",
+        "deepseek",
+        "qwen",
+        "glm",
+        "kimi",
+        "grok"
+      ],
+      "extraCostModels": [
+        "multi",
+        "claude",
+        "gpt",
+        "gemini",
+        "deepseek",
+        "qwen",
+        "glm",
+        "kimi",
+        "grok"
+      ],
+      "access": "Claude Code, Codex, Cline, Roo Code and any OpenAI/Anthropic-compatible agent via API key",
+      "limits": {
+        "text": "Pay-as-you-go per token with 0% inference markup over provider list rates plus ~5.5% fiat (~5.0% crypto) credit purchase fee",
+        "windows": [
+          {
+            "kind": "pay-as-you-go",
+            "unit": "usd",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://openrouter.ai/pricing",
+        "https://openrouter.ai/models"
+      ],
+      "toolId": "openrouter",
+      "toolName": "OpenRouter",
+      "vendor": "OpenRouter",
+      "toolSourceUrl": "https://openrouter.ai/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "qwen-code-lite",
+      "plan": "Token Plan Lite",
+      "priceMonthlyUSD": 6,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "qwen",
+        "deepseek",
+        "glm",
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "20,000 credits per month with rolling 5-hour and weekly rate windows (1-2 concurrent agents)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 20000
+          },
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/"
+      ],
+      "toolId": "qwen-code",
+      "toolName": "Qwen Code (Alibaba Cloud Token Plan)",
+      "vendor": "Alibaba Cloud",
+      "toolSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "qwen-code-essential",
+      "plan": "Token Plan Essential",
+      "priceMonthlyUSD": 10,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "qwen",
+        "deepseek",
+        "glm",
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "45,000 credits per month with rolling 5-hour and weekly rate windows (2-3 concurrent agents)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 45000
+          },
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/"
+      ],
+      "toolId": "qwen-code",
+      "toolName": "Qwen Code (Alibaba Cloud Token Plan)",
+      "vendor": "Alibaba Cloud",
+      "toolSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "qwen-code-standard",
+      "plan": "Token Plan Standard",
+      "priceMonthlyUSD": 18,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "qwen",
+        "deepseek",
+        "glm",
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "80,000 credits per month with rolling 5-hour and weekly rate windows (3-4 concurrent agents)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 80000
+          },
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/"
+      ],
+      "toolId": "qwen-code",
+      "toolName": "Qwen Code (Alibaba Cloud Token Plan)",
+      "vendor": "Alibaba Cloud",
+      "toolSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "qwen-code-pro",
+      "plan": "Token Plan Pro",
+      "priceMonthlyUSD": 43,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "qwen",
+        "deepseek",
+        "glm",
+        "kimi"
+      ],
+      "extraCostModels": [],
+      "access": "Qwen Code CLI, Claude Code, Cline and OpenAI/Anthropic-compatible agents via API key",
+      "limits": {
+        "text": "200,000 credits per month with rolling 5-hour and weekly rate windows (6-8 concurrent agents)",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "credits",
+            "amount": 200000
+          },
+          {
+            "kind": "rolling",
+            "hours": 5,
+            "unit": "credits",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "credits",
+            "amount": null
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/"
+      ],
+      "toolId": "qwen-code",
+      "toolName": "Qwen Code (Alibaba Cloud Token Plan)",
+      "vendor": "Alibaba Cloud",
+      "toolSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "windsurf-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "swe"
+      ],
+      "extraCostModels": [],
+      "access": "Windsurf editor, IDE extensions",
+      "limits": {
+        "text": "Unlimited Tab completions and inline edits plus light daily and weekly agent quota",
+        "windows": [
+          {
+            "kind": "daily",
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://windsurf.com/pricing",
+        "https://devin.ai/pricing"
+      ],
+      "toolId": "windsurf",
+      "toolName": "Windsurf",
+      "vendor": "Cognition",
+      "toolSourceUrl": "https://windsurf.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "windsurf-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini",
+        "swe"
+      ],
+      "extraCostModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "access": "Windsurf editor, IDE extensions",
+      "limits": {
+        "text": "Unlimited Tab completions plus standard daily and weekly Cascade agent quotas; extra usage billed at API token rates",
+        "windows": [
+          {
+            "kind": "daily",
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://windsurf.com/pricing",
+        "https://devin.ai/pricing"
+      ],
+      "toolId": "windsurf",
+      "toolName": "Windsurf",
+      "vendor": "Cognition",
+      "toolSourceUrl": "https://windsurf.com/pricing",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "windsurf-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude",
+        "gpt",
+        "gemini",
+        "swe"
+      ],
+      "extraCostModels": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "access": "Windsurf editor, IDE extensions, Devin cloud agents",
+      "limits": {
+        "text": "Expanded daily and weekly agent quotas across frontier models plus Devin cloud features",
+        "windows": [
+          {
+            "kind": "daily",
+            "unit": "unknown",
+            "amount": null
+          },
+          {
+            "kind": "weekly",
+            "unit": "unknown",
+            "amount": null
+          }
+        ],
+        "published": false
+      },
+      "sources": [
+        "https://windsurf.com/pricing",
+        "https://devin.ai/pricing"
+      ],
+      "toolId": "windsurf",
+      "toolName": "Windsurf",
+      "vendor": "Cognition",
+      "toolSourceUrl": "https://windsurf.com/pricing",
+      "verifiedOn": "2026-12-06"
+    }
+  ]
+}

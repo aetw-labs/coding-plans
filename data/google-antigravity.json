@@ -1,0 +1,80 @@
+{
+  "toolId": "google-antigravity",
+  "name": "Google Antigravity (Gemini CLI / agy)",
+  "vendor": "Google",
+  "sourceUrl": "https://antigravity.google",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "google-antigravity-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gemini"],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "Unlimited tab completions plus baseline weekly agent quota on Gemini 4 Hydrogen",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://antigravity.google", "https://one.google.com/about/google-ai-plans/"]
+    },
+    {
+      "id": "google-antigravity-pro",
+      "plan": "Google AI Pro",
+      "priceMonthlyUSD": 19.99,
+      "priceMonthlyAnnualUSD": 16.67,
+      "includedModels": ["gemini", "claude"],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "Higher agent quota refreshing every 5 hours up to a weekly cap across Gemini 4 and partner Claude models",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://antigravity.google", "https://one.google.com/about/google-ai-plans/"]
+    },
+    {
+      "id": "google-antigravity-ultra-5x",
+      "plan": "Google AI Ultra 5x",
+      "priceMonthlyUSD": 99.99,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gemini", "claude"],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "5x Google AI Pro agent usage with 5-hour quota refreshes and weekly cap",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://antigravity.google", "https://one.google.com/about/google-ai-plans/"]
+    },
+    {
+      "id": "google-antigravity-ultra-20x",
+      "plan": "Google AI Ultra 20x",
+      "priceMonthlyUSD": 199.99,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["gemini", "claude"],
+      "extraCostModels": [],
+      "access": "Antigravity IDE, agy CLI",
+      "limits": {
+        "text": "20x Google AI Pro agent usage with maximum 5-hour and weekly rate limits",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://antigravity.google", "https://one.google.com/about/google-ai-plans/"]
+    }
+  ]
+}

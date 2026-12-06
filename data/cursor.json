@@ -1,0 +1,94 @@
+{
+  "toolId": "cursor",
+  "name": "Cursor",
+  "vendor": "Anysphere (X Subscription)",
+  "sourceUrl": "https://cursor.com/pricing",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "cursor-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["grok"],
+      "extraCostModels": [],
+      "access": "Cursor editor",
+      "limits": {
+        "text": "Limited agent and chat requests",
+        "windows": [
+          { "kind": "monthly", "unit": "requests", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://cursor.com/pricing"]
+    },
+    {
+      "id": "cursor-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 8,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["grok"],
+      "extraCostModels": [],
+      "access": "Cursor editor",
+      "limits": {
+        "text": "Shared weekly usage pool, Grok models only",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://cursor.com/pricing"]
+    },
+    {
+      "id": "cursor-premium",
+      "plan": "Premium",
+      "priceMonthlyUSD": 30,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["grok"],
+      "extraCostModels": ["claude", "gpt"],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "4x Plus usage, refreshed weekly",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://cursor.com/pricing"]
+    },
+    {
+      "id": "cursor-super",
+      "plan": "Super",
+      "priceMonthlyUSD": 100,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["grok"],
+      "extraCostModels": ["claude", "gpt"],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "15x Plus usage, refreshed weekly",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://cursor.com/pricing"]
+    },
+    {
+      "id": "cursor-ultra",
+      "plan": "Ultra",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["grok"],
+      "extraCostModels": ["claude", "gpt"],
+      "access": "Cursor editor, cloud agents",
+      "limits": {
+        "text": "50x Plus usage, refreshed weekly",
+        "windows": [
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://cursor.com/pricing"]
+    }
+  ]
+}

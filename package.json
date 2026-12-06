@@ -1,0 +1,61 @@
+{
+  "name": "coding-plans",
+  "version": "2026.12.6",
+  "description": "Open dataset of AI coding subscriptions, prices, included models, and usage limits.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brian Weerasinghe <brian@aieatingtheworld.com> (https://github.com/brianweerasinghe)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aetw-labs/coding-plans.git"
+  },
+  "homepage": "https://github.com/aetw-labs/coding-plans#readme",
+  "bugs": {
+    "url": "https://github.com/aetw-labs/coding-plans/issues"
+  },
+  "keywords": [
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "glm",
+    "pricing",
+    "usage-limits",
+    "dataset"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./plans.json": "./dist/plans.json",
+    "./schema.json": "./dist/schema.json"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "sync": "tsx scripts/sync-from-aetw.ts",
+    "validate": "tsx scripts/validate.ts",
+    "build": "tsx scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "npm run typecheck && npm run validate && npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

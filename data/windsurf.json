@@ -1,0 +1,63 @@
+{
+  "toolId": "windsurf",
+  "name": "Windsurf",
+  "vendor": "Cognition",
+  "sourceUrl": "https://windsurf.com/pricing",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "windsurf-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["swe"],
+      "extraCostModels": [],
+      "access": "Windsurf editor, IDE extensions",
+      "limits": {
+        "text": "Unlimited Tab completions and inline edits plus light daily and weekly agent quota",
+        "windows": [
+          { "kind": "daily", "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://windsurf.com/pricing", "https://devin.ai/pricing"]
+    },
+    {
+      "id": "windsurf-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 20,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["claude", "gpt", "gemini", "swe"],
+      "extraCostModels": ["claude", "gpt", "gemini"],
+      "access": "Windsurf editor, IDE extensions",
+      "limits": {
+        "text": "Unlimited Tab completions plus standard daily and weekly Cascade agent quotas; extra usage billed at API token rates",
+        "windows": [
+          { "kind": "daily", "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://windsurf.com/pricing", "https://devin.ai/pricing"]
+    },
+    {
+      "id": "windsurf-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 200,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": ["claude", "gpt", "gemini", "swe"],
+      "extraCostModels": ["claude", "gpt", "gemini"],
+      "access": "Windsurf editor, IDE extensions, Devin cloud agents",
+      "limits": {
+        "text": "Expanded daily and weekly agent quotas across frontier models plus Devin cloud features",
+        "windows": [
+          { "kind": "daily", "unit": "unknown", "amount": null },
+          { "kind": "weekly", "unit": "unknown", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://windsurf.com/pricing", "https://devin.ai/pricing"]
+    }
+  ]
+}

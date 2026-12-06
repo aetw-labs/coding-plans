@@ -1,0 +1,63 @@
+{
+  "toolId": "kimi-code",
+  "name": "Kimi Code",
+  "vendor": "Moonshot AI",
+  "sourceUrl": "https://www.kimi.com",
+  "verifiedOn": "2026-12-06",
+  "plans": [
+    {
+      "id": "kimi-code-plus",
+      "plan": "Plus",
+      "priceMonthlyUSD": 19,
+      "priceMonthlyAnnualUSD": 15,
+      "includedModels": ["kimi"],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Rolling 5-hour rate window plus monthly shared membership credit pool (1 concurrent agent task)",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "monthly", "unit": "credits", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://www.kimi.com"]
+    },
+    {
+      "id": "kimi-code-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 39,
+      "priceMonthlyAnnualUSD": 31,
+      "includedModels": ["kimi"],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Expanded rolling 5-hour rate window and monthly agent credit pool plus Goal Mode",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "monthly", "unit": "credits", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://www.kimi.com"]
+    },
+    {
+      "id": "kimi-code-max",
+      "plan": "Max",
+      "priceMonthlyUSD": 99,
+      "priceMonthlyAnnualUSD": 79,
+      "includedModels": ["kimi"],
+      "extraCostModels": [],
+      "access": "Claude Code, Codex, OpenCode, Kimi Claw and Kimi CLI via Kimi Code Console key",
+      "limits": {
+        "text": "Higher rolling 5-hour rate window, larger monthly credit pool, higher agent concurrency and 1M context",
+        "windows": [
+          { "kind": "rolling", "hours": 5, "unit": "credits", "amount": null },
+          { "kind": "monthly", "unit": "credits", "amount": null }
+        ],
+        "published": false
+      },
+      "sources": ["https://www.kimi.com"]
+    }
+  ]
+}
