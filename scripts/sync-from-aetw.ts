@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 import type {
   CodingPlanEntry,
   ModelFamily,
@@ -107,6 +108,13 @@ export function mapSanityTool(
   };
 }
 
+export function hasToolChanged(
+  existing: VendorTool | undefined,
+  next: VendorTool
+): boolean {
+  return !isDeepStrictEqual(existing, next);
+}
+
 async function main(): Promise<void> {
   const rootDir = resolve(fileURLToPath(new URL("..", import.meta.url)));
   const dataDir = join(rootDir, "data");
@@ -135,10 +143,9 @@ async function main(): Promise<void> {
       : undefined;
 
     const mapped = mapSanityTool(doc, existing);
-    const nextJson = `${JSON.stringify(mapped, null, 2)}\n`;
-    const prevJson = existsSync(targetPath) ? readFileSync(targetPath, "utf8") : "";
 
-    if (nextJson !== prevJson) {
+    if (hasToolChanged(existing, mapped)) {
+      const nextJson = `${JSON.stringify(mapped, null, 2)}\n`;
       writeFileSync(targetPath, nextJson, "utf8");
       updatedCount += 1;
       console.log(`Updated data/${doc.toolId}.json`);
