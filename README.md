@@ -1,6 +1,6 @@
 # coding-plans
 
-![Data updated](https://img.shields.io/badge/data_updated-2026--12--06-brightgreen)
+![Data updated](https://img.shields.io/badge/data_updated-2026--12--07-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Every AI coding subscription (Claude Code, Codex, Cursor, GitHub Copilot, Google Antigravity, Windsurf, GLM, Kimi, Qwen Code, and pay-as-you-go baselines) with its price, included models, and usage limits as dated, sourced JSON you can `npm install` or fetch.
@@ -34,6 +34,7 @@ console.log(byVendor("Anthropic"));
 <!-- VENDOR_TABLE_START -->
 | Tool | Vendor | Plans | Price range (USD) | Numeric limits published? | Verified on | Source |
 |---|---|---:|---|---|---|---|
+| **Amazon Q Developer** (`amazon-q`) | AWS | 2 | Free – $19/mo | Yes | 2026-12-07 | [Pricing](https://aws.amazon.com/q/developer/pricing/) |
 | **Claude Code** (`claude-code`) | Anthropic | 3 | $20 – $200/mo | No (vendor text only) | 2026-12-06 | [Pricing](https://claude.com/pricing) |
 | **Codex** (`codex`) | OpenAI | 6 | Free – $500/mo | Yes | 2026-12-06 | [Pricing](https://learn.chatgpt.com/docs/pricing) |
 | **Cursor** (`cursor`) | Anysphere (X Subscription) | 5 | Free – $200/mo | No (vendor text only) | 2026-12-06 | [Pricing](https://cursor.com/pricing) |

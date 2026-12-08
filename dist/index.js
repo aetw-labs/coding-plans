@@ -4,6 +4,70 @@ export const dataset = {
   "verifiedOn": "2026-12-06",
   "tools": [
     {
+      "toolId": "amazon-q",
+      "name": "Amazon Q Developer",
+      "vendor": "AWS",
+      "sourceUrl": "https://aws.amazon.com/q/developer/pricing/",
+      "verifiedOn": "2026-12-07",
+      "plans": [
+        {
+          "id": "amazon-q-free",
+          "plan": "Free",
+          "priceMonthlyUSD": 0,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "IDE plug-ins and command line with a personal AWS Builder ID",
+          "limits": {
+            "text": "50 agentic requests per month for Q&A chat and agentic coding; up to 1,000 lines of submitted code per month for Java upgrades.",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "requests",
+                "amount": 50,
+                "notes": "Agentic requests. The Java transformation allowance is measured separately in lines of code."
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://aws.amazon.com/q/developer/pricing/",
+            "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-tiers.html"
+          ]
+        },
+        {
+          "id": "amazon-q-pro",
+          "plan": "Pro",
+          "priceMonthlyUSD": 19,
+          "priceMonthlyAnnualUSD": null,
+          "includedModels": [
+            "claude"
+          ],
+          "extraCostModels": [],
+          "access": "IDE plug-ins and command line with a personal AWS Builder ID subscription",
+          "limits": {
+            "text": "10,000 inference requests per month for agentic features, not 10,000 user prompts. Java upgrades include 4,000 lines of submitted code per user per month, pooled at account level; additional eligible lines cost $0.003 each.",
+            "windows": [
+              {
+                "kind": "monthly",
+                "unit": "requests",
+                "amount": 10000,
+                "notes": "AWS service quota expressed in inference requests, not directly comparable with the Free tier's user-facing agentic requests. The Java transformation allowance is measured separately in lines of code."
+              }
+            ],
+            "published": true
+          },
+          "sources": [
+            "https://aws.amazon.com/q/developer/pricing/",
+            "https://docs.aws.amazon.com/general/latest/gr/amazonqdev.html",
+            "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-tiers.html"
+          ]
+        }
+      ]
+    },
+    {
       "toolId": "claude-code",
       "name": "Claude Code",
       "vendor": "Anthropic",
@@ -1222,6 +1286,71 @@ export const dataset = {
     }
   ],
   "plans": [
+    {
+      "id": "amazon-q-free",
+      "plan": "Free",
+      "priceMonthlyUSD": 0,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "IDE plug-ins and command line with a personal AWS Builder ID",
+      "limits": {
+        "text": "50 agentic requests per month for Q&A chat and agentic coding; up to 1,000 lines of submitted code per month for Java upgrades.",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "requests",
+            "amount": 50,
+            "notes": "Agentic requests. The Java transformation allowance is measured separately in lines of code."
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://aws.amazon.com/q/developer/pricing/",
+        "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-tiers.html"
+      ],
+      "toolId": "amazon-q",
+      "toolName": "Amazon Q Developer",
+      "vendor": "AWS",
+      "toolSourceUrl": "https://aws.amazon.com/q/developer/pricing/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "id": "amazon-q-pro",
+      "plan": "Pro",
+      "priceMonthlyUSD": 19,
+      "priceMonthlyAnnualUSD": null,
+      "includedModels": [
+        "claude"
+      ],
+      "extraCostModels": [],
+      "access": "IDE plug-ins and command line with a personal AWS Builder ID subscription",
+      "limits": {
+        "text": "10,000 inference requests per month for agentic features, not 10,000 user prompts. Java upgrades include 4,000 lines of submitted code per user per month, pooled at account level; additional eligible lines cost $0.003 each.",
+        "windows": [
+          {
+            "kind": "monthly",
+            "unit": "requests",
+            "amount": 10000,
+            "notes": "AWS service quota expressed in inference requests, not directly comparable with the Free tier's user-facing agentic requests. The Java transformation allowance is measured separately in lines of code."
+          }
+        ],
+        "published": true
+      },
+      "sources": [
+        "https://aws.amazon.com/q/developer/pricing/",
+        "https://docs.aws.amazon.com/general/latest/gr/amazonqdev.html",
+        "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-tiers.html"
+      ],
+      "toolId": "amazon-q",
+      "toolName": "Amazon Q Developer",
+      "vendor": "AWS",
+      "toolSourceUrl": "https://aws.amazon.com/q/developer/pricing/",
+      "verifiedOn": "2026-12-07"
+    },
     {
       "id": "claude-code-pro",
       "plan": "Pro",
