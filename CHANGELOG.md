@@ -6,6 +6,7 @@ Versions use calendar versioning (`YYYY.M.D`).
 ## [Unreleased]
 
 ### Added
+- Amazon Q Developer Free and Pro plans (`data/amazon-q.json`), by @suirindo (#10).
 - `coding-plans list [--vendor <name>] [--json]` command, by @s1reyash (#7).
 
 ## [2026.12.6] - 2026-12-06
