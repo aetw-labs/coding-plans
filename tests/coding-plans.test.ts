@@ -1,9 +1,11 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateDataDir, validateToolObject } from "../scripts/validate.ts";
 import { buildPackage } from "../scripts/build.ts";
+import { hasToolChanged, mapSanityTool } from "../scripts/sync-from-aetw.ts";
 
 const rootDir = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const dataDir = join(rootDir, "data");
@@ -118,18 +120,63 @@ describe("coding-plans dataset validation", () => {
 
 describe("coding-plans build and ESM exports", () => {
   it("builds dist/ artifacts and exports working lookup functions", async () => {
+    const { version: expectedVersion } = JSON.parse(
+      readFileSync(join(rootDir, "package.json"), "utf8")
+    ) as { version: string };
     const ds = buildPackage(rootDir);
-    assert.equal(ds.version, "2026.12.6");
+    assert.equal(ds.version, expectedVersion);
     assert.ok(ds.plans.length >= 25);
 
     const distIndexPath = join(rootDir, "dist", "index.js");
     const pkg = await import(distIndexPath);
-    assert.equal(pkg.DATA_VERSION, "2026.12.6");
+    assert.equal(pkg.DATA_VERSION, expectedVersion);
     assert.ok(Array.isArray(pkg.plans));
     assert.equal(pkg.getPlan("claude-code-pro")?.priceMonthlyUSD, 20);
     assert.equal(pkg.getPlan("github-copilot-pro")?.limits.published, true);
     assert.ok(pkg.byVendor("Anthropic").length >= 3);
     assert.ok(pkg.byTool("codex").length >= 5);
+  });
+
+  it("treats semantically identical Sanity sync data as unchanged", () => {
+    const existing = JSON.parse(
+      readFileSync(join(dataDir, "claude-code.json"), "utf8")
+    );
+    const sanityDoc = {
+      toolId: existing.toolId,
+      name: existing.name,
+      vendor: existing.vendor,
+      sourceUrl: existing.sourceUrl,
+      verifiedOn: existing.verifiedOn,
+      plans: existing.plans.map((p: {
+        plan: string;
+        priceMonthlyUSD: number;
+        priceMonthlyAnnualUSD: number | null;
+        includedModels: string[];
+        extraCostModels: string[];
+        access: string;
+        limits: { text: string };
+      }) => ({
+        plan: p.plan,
+        priceMonthly: p.priceMonthlyUSD,
+        priceMonthlyAnnual: p.priceMonthlyAnnualUSD,
+        includedModels: p.includedModels,
+        extraCostModels: p.extraCostModels,
+        access: p.access,
+        limits: p.limits.text,
+      })),
+    };
+
+    const mapped = mapSanityTool(sanityDoc, existing);
+    assert.equal(hasToolChanged(existing, mapped), false);
+
+    const modified = {
+      ...mapped,
+      plans: mapped.plans.map((p, i) =>
+        i === 0 ? { ...p, priceMonthlyUSD: p.priceMonthlyUSD + 5 } : p
+      ),
+    };
+    assert.equal(hasToolChanged(existing, modified), true);
+    assert.equal(hasToolChanged(undefined, mapped), true);
   });
 
   it("runs the CLI list helper with --vendor and --json", async () => {

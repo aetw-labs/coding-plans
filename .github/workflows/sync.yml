@@ -23,7 +23,7 @@ jobs:
       - name: Check for data changes
         id: diff
         run: |
-          if git diff --quiet data/; then
+          if [ -z "$(git status --porcelain data/)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -33,8 +33,7 @@ jobs:
         run: |
           CALVER=$(date -u +"%Y.%-m.%-d")
           npm version "$CALVER" --no-git-tag-version --allow-same-version
-          npm run build
-          npm test
+          npm run check
       - name: Create Pull Request
         if: steps.diff.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7.0.11
