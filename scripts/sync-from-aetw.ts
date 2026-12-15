@@ -61,6 +61,14 @@ export function mapSanityTool(
   doc: SanityCodingTool,
   existing?: VendorTool
 ): VendorTool {
+  // The repository is the source of truth for anything verified more recently
+  // than the CMS copy. Without this, a merged community PR (a price fix, a new
+  // tier, published numeric limits) would be silently reverted by the next
+  // daily sync whenever the CMS still holds the older verification.
+  if (existing && existing.verifiedOn > doc.verifiedOn) {
+    return existing;
+  }
+
   const existingPlansByName = new Map<string, CodingPlanEntry>();
   if (existing) {
     for (const p of existing.plans) {

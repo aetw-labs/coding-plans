@@ -12,6 +12,18 @@ Thank you for helping keep AI coding subscription prices and usage limits accura
 3. **US list prices in USD:** Use standard US month-to-month pricing for `priceMonthlyUSD` and effective monthly annual pricing for `priceMonthlyAnnualUSD` (`null` if no annual discount exists).
 4. **Freshness date:** Update `verifiedOn` (`YYYY-MM-DD`) whenever you verify a vendor's page. Entries older than 90 days fail CI.
 
+## How your change survives the daily sync
+
+A scheduled job also pulls plan data from the AI Eating The World CMS once a day. For each vendor file, the copy with the newest `verifiedOn` wins: if your PR sets `verifiedOn` to the day you checked the vendor's page, the sync leaves your entry alone until someone verifies it again more recently. So always bump `verifiedOn` when you change a price, tier or limit.
+
+## Adding a new vendor
+
+1. Copy an existing file in `data/` (for example `data/amazon-q.json`) to `data/<tool-id>.json`, where `<tool-id>` is lowercase and hyphenated.
+2. Fill in every plan from the vendor's official pricing page, following the rules above.
+3. Run `npm run check`. It validates the file, rebuilds `dist/`, regenerates the README vendor table and runs the tests. Commit the regenerated files too, because CI fails if they are out of date.
+
+Issues labelled `good first issue` and `data` are vendors and tiers we know are missing.
+
 ## Local Workflow
 
 ```bash
