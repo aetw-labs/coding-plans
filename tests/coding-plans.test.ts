@@ -179,6 +179,51 @@ describe("coding-plans build and ESM exports", () => {
     assert.equal(hasToolChanged(undefined, mapped), true);
   });
 
+  it("keeps a repo entry that was verified more recently than the CMS copy", () => {
+    const existing = JSON.parse(
+      readFileSync(join(dataDir, "claude-code.json"), "utf8")
+    );
+    const contributed = {
+      ...existing,
+      verifiedOn: "2099-01-01",
+      plans: existing.plans.map((p: { priceMonthlyUSD: number }, i: number) =>
+        i === 0 ? { ...p, priceMonthlyUSD: p.priceMonthlyUSD + 1 } : p
+      ),
+    };
+    const staleSanityDoc = {
+      toolId: existing.toolId,
+      name: existing.name,
+      vendor: existing.vendor,
+      sourceUrl: existing.sourceUrl,
+      verifiedOn: existing.verifiedOn,
+      plans: existing.plans.map((p: {
+        plan: string;
+        priceMonthlyUSD: number;
+        priceMonthlyAnnualUSD: number | null;
+        includedModels: string[];
+        extraCostModels: string[];
+        access: string;
+        limits: { text: string };
+      }) => ({
+        plan: p.plan,
+        priceMonthly: p.priceMonthlyUSD,
+        priceMonthlyAnnual: p.priceMonthlyAnnualUSD,
+        includedModels: p.includedModels,
+        extraCostModels: p.extraCostModels,
+        access: p.access,
+        limits: p.limits.text,
+      })),
+    };
+
+    const mapped = mapSanityTool(staleSanityDoc, contributed);
+    assert.equal(hasToolChanged(contributed, mapped), false);
+
+    const newerSanityDoc = { ...staleSanityDoc, verifiedOn: "2099-02-01" };
+    const remapped = mapSanityTool(newerSanityDoc, contributed);
+    assert.equal(remapped.verifiedOn, "2099-02-01");
+    assert.equal(remapped.plans[0].priceMonthlyUSD, existing.plans[0].priceMonthlyUSD);
+  });
+
   it("runs the CLI list helper with --vendor and --json", async () => {
     const { execFileSync } = await import("node:child_process");
     const binPath = join(rootDir, "bin", "coding-plans.mjs");

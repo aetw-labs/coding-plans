@@ -5,6 +5,11 @@ Versions use calendar versioning (`YYYY.M.D`).
 
 ## [Unreleased]
 
+### Fixed
+- Daily CMS sync no longer reverts community data changes: the copy with the newest `verifiedOn` wins (#13).
+
+## [2026.12.15] - 2026-12-15
+
 ### Added
 - Amazon Q Developer Free and Pro plans (`data/amazon-q.json`), by @suirindo (#10).
 - `coding-plans list [--vendor <name>] [--json]` command, by @s1reyash (#7).
