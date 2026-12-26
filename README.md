@@ -1,6 +1,6 @@
 # coding-plans
 
-![Data updated](https://img.shields.io/badge/data_updated-2026--12--07-brightgreen)
+![Data updated](https://img.shields.io/badge/data_updated-2026--12--23-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Every AI coding subscription (Claude Code, Codex, Cursor, GitHub Copilot, Google Antigravity, Windsurf, GLM, Kimi, Qwen Code, and pay-as-you-go baselines) with its price, included models, and usage limits as dated, sourced JSON you can `npm install` or fetch.
@@ -40,7 +40,7 @@ console.log(byVendor("Anthropic"));
 | **Cursor** (`cursor`) | Anysphere (X Subscription) | 5 | Free – $200/mo | No (vendor text only) | 2026-12-06 | [Pricing](https://cursor.com/pricing) |
 | **DeepSeek API** (`deepseek`) | DeepSeek | 1 | Pay-as-you-go | No (vendor text only) | 2026-12-06 | [Pricing](https://api-docs.deepseek.com/quick_start/pricing) |
 | **GitHub Copilot** (`github-copilot`) | GitHub | 4 | Free – $100/mo | Yes | 2026-12-06 | [Pricing](https://github.com/features/copilot/plans) |
-| **GLM Coding Plan** (`glm-coding-plan`) | Z.ai | 3 | $18 – $168/mo | Yes | 2026-12-06 | [Pricing](https://z.ai/subscribe) |
+| **GLM Coding Plan** (`glm-coding-plan`) | Z.ai | 3 | $18 – $168/mo | Yes | 2026-12-23 | [Pricing](https://z.ai/subscribe) |
 | **Google Antigravity (Gemini CLI / agy)** (`google-antigravity`) | Google | 4 | Free – $199.99/mo | No (vendor text only) | 2026-12-06 | [Pricing](https://antigravity.google) |
 | **Kimi Code** (`kimi-code`) | Moonshot AI | 3 | $19 – $99/mo | No (vendor text only) | 2026-12-06 | [Pricing](https://www.kimi.com) |
 | **OpenRouter** (`openrouter`) | OpenRouter | 1 | Pay-as-you-go | No (vendor text only) | 2026-12-06 | [Pricing](https://openrouter.ai/pricing) |

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.15",
+  "version": "2026.12.26",
   "verifiedOn": "2026-12-06",
   "tools": [
     {
@@ -616,7 +616,7 @@
       "name": "GLM Coding Plan",
       "vendor": "Z.ai",
       "sourceUrl": "https://z.ai/subscribe",
-      "verifiedOn": "2026-12-06",
+      "verifiedOn": "2026-12-23",
       "plans": [
         {
           "id": "glm-coding-plan-lite",
@@ -1979,7 +1979,7 @@
       "toolName": "GLM Coding Plan",
       "vendor": "Z.ai",
       "toolSourceUrl": "https://z.ai/subscribe",
-      "verifiedOn": "2026-12-06"
+      "verifiedOn": "2026-12-23"
     },
     {
       "id": "glm-coding-plan-pro",
@@ -2015,7 +2015,7 @@
       "toolName": "GLM Coding Plan",
       "vendor": "Z.ai",
       "toolSourceUrl": "https://z.ai/subscribe",
-      "verifiedOn": "2026-12-06"
+      "verifiedOn": "2026-12-23"
     },
     {
       "id": "glm-coding-plan-max",
@@ -2051,7 +2051,7 @@
       "toolName": "GLM Coding Plan",
       "vendor": "Z.ai",
       "toolSourceUrl": "https://z.ai/subscribe",
-      "verifiedOn": "2026-12-06"
+      "verifiedOn": "2026-12-23"
     },
     {
       "id": "google-antigravity-free",

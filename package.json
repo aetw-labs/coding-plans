@@ -1,6 +1,6 @@
 {
   "name": "coding-plans",
-  "version": "2026.12.15",
+  "version": "2026.12.26",
   "description": "Open dataset of AI coding subscriptions, prices, included models, and usage limits.",
   "type": "module",
   "license": "MIT",
